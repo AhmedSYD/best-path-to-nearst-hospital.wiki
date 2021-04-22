@@ -42,3 +42,9 @@ You can find the libraries in the `requirements.txt` and install them by running
 - [Location of hospitals and clinics in Calgary dataset](https://data.calgary.ca/Services-and-Amenities/Calgary-Health-Clinics-and-Hospitals/pp67-7mf4)
 - [Location of traffic control signals in Calgary dataset](https://data.calgary.ca/Health-and-Safety/Map-of-Traffic-Control-Signals/vspk-q7t7?fbclid=IwAR3qDZp7X27YP8nSQsXSs399_H4xoZ7eNdrnOJca7HqUvQK9qosuu84Z_8A)
 - [Mapbox Studio Editor](https://studio.mapbox.com/)
+
+## Database Tables:
+Three tables are created in our database:
+1- **Users** table and its attributes are: ID, First Name, Last Name, Username, and passwords.
+2- **Hospitals/Clinics** table and its attributes are: ID, Name, Type, Address, and Comm_code.
+3- **Reviews** table and its attributes are: Id, Rate, comment, User_id (foreign key for **users** table), and Hospital_id (foreign key for **Hospitals/Clinics** table)
