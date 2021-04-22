@@ -45,6 +45,6 @@ You can find the libraries in the `requirements.txt` and install them by running
 
 ## Database Tables:
 Three tables are created in our database:
-1- **Users** table and its attributes are: ID, First Name, Last Name, Username, and passwords.
-2- **Hospitals/Clinics** table and its attributes are: ID, Name, Type, Address, and Comm_code.
-3- **Reviews** table and its attributes are: Id, Rate, comment, User_id (foreign key for **users** table), and Hospital_id (foreign key for **Hospitals/Clinics** table)
+1. **Users** table and its attributes are: ID, First Name, Last Name, Username, and passwords.
+2. **Hospitals/Clinics** table and its attributes are: ID, Name, Type, Address, and Comm_code.
+3. **Reviews** table and its attributes are: Id, Rate, comment, User_id (foreign key for **users** table), and Hospital_id (foreign key for **Hospitals/Clinics** table)
